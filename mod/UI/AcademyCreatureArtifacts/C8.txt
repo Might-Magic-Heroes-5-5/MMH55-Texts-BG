@@ -1,0 +1,1 @@
+﻿<center><body_bright>Пробиване<br><color_default>Увеличава атаката с: 1+3*K/20.

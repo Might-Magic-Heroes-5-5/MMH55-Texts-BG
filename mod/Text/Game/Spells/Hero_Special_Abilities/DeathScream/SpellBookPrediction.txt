@@ -1,0 +1,1 @@
+﻿Намалява инициативата с <value=initiative_bonus>%, морала и късмета с <value=enchant> за <value=duration> хода.

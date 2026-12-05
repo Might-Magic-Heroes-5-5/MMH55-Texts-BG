@@ -1,0 +1,1 @@
+﻿Бягство/Предаване. <hotkey=input_Combat_Retreat>

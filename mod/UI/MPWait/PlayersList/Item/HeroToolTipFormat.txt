@@ -1,0 +1,1 @@
+﻿<color=green>Име: <value=heroname><color=white><br><value=herospecialisation>

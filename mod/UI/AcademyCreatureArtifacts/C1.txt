@@ -1,0 +1,1 @@
+﻿<center><body_bright>Морал<br><color_default>Увеличава морала с: 1+K/20.

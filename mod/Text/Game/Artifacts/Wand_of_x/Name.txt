@@ -1,0 +1,1 @@
+﻿Пръчка на <value=spell_name>

@@ -1,0 +1,1 @@
+﻿<color=yellow>Вече посети този Шантирски диск и откри <value=amount> от <value=total>!

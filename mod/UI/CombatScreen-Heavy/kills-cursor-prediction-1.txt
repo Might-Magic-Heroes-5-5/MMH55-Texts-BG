@@ -1,0 +1,2 @@
+﻿Вреда: <color=green><value=damage><color=white><br>
+Убити: <color=red><value=kills><color=white>

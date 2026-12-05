@@ -1,0 +1,1 @@
+﻿<center><body_bright>Скорост<br><color_default>Увеличава скоростта с: 1+K/40.

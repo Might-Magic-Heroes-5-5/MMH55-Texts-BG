@@ -1,0 +1,1 @@
+﻿<color=yellow>Откриваш тела в криптата под светилището! (+<value=num> <value=upgtype>)

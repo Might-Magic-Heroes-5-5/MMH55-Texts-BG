@@ -1,0 +1,1 @@
+﻿<value=target_color>Душевна връзка:<body_bright> болката на <value=source> добавя <value=damage> мана на <value=target>

@@ -1,0 +1,1 @@
+﻿<value=target_color>Ефект на страха:<body_bright> <value=target> бяга надалеч, а хода им се забавя с <value=damage>% ATB.

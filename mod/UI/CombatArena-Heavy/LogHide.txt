@@ -1,0 +1,1 @@
+﻿Скрий хрониката на битката <hotkey=input_switch_atb_log>.

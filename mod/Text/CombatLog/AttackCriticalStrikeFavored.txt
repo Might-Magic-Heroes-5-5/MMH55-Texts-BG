@@ -1,0 +1,1 @@
+﻿<value=source_color><value=source> удря предпочитан враг <value=target> със Съкрушителен удар:<value=font> <value=damage> нанесена вреда (загинаха <value=dead>).

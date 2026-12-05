@@ -1,0 +1,1 @@
+﻿<color_default>+<value=attack> Атака, -<value=defense> защита, +<value=init> инициатива

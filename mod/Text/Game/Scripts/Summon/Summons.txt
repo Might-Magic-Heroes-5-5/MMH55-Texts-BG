@@ -1,0 +1,1 @@
+﻿<color=yellow>Храмът те награждава с <value=num> <value=upgtype>

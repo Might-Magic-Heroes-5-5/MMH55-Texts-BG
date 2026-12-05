@@ -1,0 +1,5 @@
+﻿Може да съживиш <body_bright><value=count> <value=name><body><br>
+
+Ще коства <body_bright><value=energy_needed> точки<body> тъмна енергия.
+
+<body_bright>Съживяваш ли ги?

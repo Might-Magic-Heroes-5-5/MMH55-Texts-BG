@@ -1,0 +1,1 @@
+﻿<value_name>Отстъпка за ръш на ИИ: <value_value><value=EE_discount> дни

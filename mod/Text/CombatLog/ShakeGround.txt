@@ -1,0 +1,1 @@
+﻿<value=source_color>Земетресение нанася <value=damage> вреда на всички създания. Загинаха <value=dead> създания.

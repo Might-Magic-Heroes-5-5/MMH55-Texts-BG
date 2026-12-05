@@ -1,0 +1,1 @@
+﻿<color=yellow>Защитата ти се увеличи с +<value=param>.

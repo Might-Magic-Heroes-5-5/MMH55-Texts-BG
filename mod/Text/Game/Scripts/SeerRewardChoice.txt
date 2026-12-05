@@ -1,0 +1,4 @@
+﻿Избери наградата си
+
+OK = <value=qty_a> <value=type_a>
+Откажи = <value=qty_b> <value=type_b>

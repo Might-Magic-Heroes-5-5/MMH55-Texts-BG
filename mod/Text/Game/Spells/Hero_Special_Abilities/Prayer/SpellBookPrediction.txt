@@ -1,0 +1,1 @@
+﻿Увеличава инициативата с <value=initiative_bonus>%, морал, атака и защита с <value=enchant> за <value=duration> хода.
