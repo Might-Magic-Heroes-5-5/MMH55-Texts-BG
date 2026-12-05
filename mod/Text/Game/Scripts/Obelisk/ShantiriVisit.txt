@@ -1,0 +1,1 @@
+﻿<color=yellow>Ти дешифрира <value=amount> от <value=total> шантирски диска!

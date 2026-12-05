@@ -1,0 +1,1 @@
+﻿<value_name>Отстъпка на ИИ за ръш: <value_value>изкл.

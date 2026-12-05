@@ -1,0 +1,1 @@
+﻿<color=yellow>Познанието ти се увеичи с +<value=param>.

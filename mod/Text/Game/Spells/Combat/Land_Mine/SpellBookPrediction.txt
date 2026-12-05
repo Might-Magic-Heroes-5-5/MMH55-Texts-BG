@@ -1,0 +1,1 @@
+﻿Ще постави <value=duration> мини, нанасящи <value=damage> вреда.

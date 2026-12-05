@@ -1,0 +1,1 @@
+﻿Това е произволна карта, базирана на шаблона <value=template>, създадена от Advanced RMG v2.79 с опциите: <value=mapsize> размер, <value=underground>, <value=water>, с <value=monsterstrenght> чудовища. Картата е за <value=playerscount> играча, началното семе е <value=startseed>

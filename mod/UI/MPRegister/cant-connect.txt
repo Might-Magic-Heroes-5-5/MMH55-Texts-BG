@@ -1,0 +1,1 @@
+﻿<body>Неуспешно свързване с H5 Lobby. Код на грешката <value=ErrorCode>

@@ -1,0 +1,1 @@
+﻿<color=green>Камъкът се разгражда и призовава <value=num> <value=upgtype>!

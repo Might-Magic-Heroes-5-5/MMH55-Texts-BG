@@ -1,0 +1,1 @@
+﻿<color=yellow>Вече успя да дешифроваш този Обелиск и разкри <value=amount> от <value=total>!

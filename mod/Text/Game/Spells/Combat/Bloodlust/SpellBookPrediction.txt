@@ -1,0 +1,1 @@
+﻿Повдига атаката с <value=enchant> за <value=duration> хода.

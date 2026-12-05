@@ -1,0 +1,1 @@
+﻿Живот на Феникса: <value=health><br>Щета: <value=min_damage> - <value=max_damage>.

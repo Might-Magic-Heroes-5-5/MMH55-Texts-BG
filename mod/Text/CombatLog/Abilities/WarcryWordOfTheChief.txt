@@ -1,0 +1,1 @@
+﻿<value=source_color><value=source> нанася <value=damage> вреда на <value=target> и забавя хода му.

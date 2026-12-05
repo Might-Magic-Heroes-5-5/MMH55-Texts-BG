@@ -1,0 +1,1 @@
+﻿<color=yellow>Ти жертваш някои от бежанците и демоните пируват! (+<value=num> <value=upgtype>)

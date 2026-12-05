@@ -1,0 +1,1 @@
+﻿<value=source_color><value=source> атакува <value=target>, използвайки специализацията си: <value=font> <value=damage> нанесена вреда (загинаха <value=dead>).

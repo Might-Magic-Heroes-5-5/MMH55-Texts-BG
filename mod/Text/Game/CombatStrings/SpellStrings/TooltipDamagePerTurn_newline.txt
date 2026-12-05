@@ -1,0 +1,1 @@
+﻿<br><color_default>понася <value=damage> вреда на всеки ход
